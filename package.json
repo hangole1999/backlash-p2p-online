@@ -1,0 +1,28 @@
+{
+  "name": "backlash-p2p-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.22 <25"
+  },
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5206"
+  },
+  "dependencies": {
+    "cannon-es": "0.20.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261110.1",
+    "@types/three": "0.187.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.5",
+    "wrangler": "4.160.0",
+    "ws": "8.22.1"
+  }
+}

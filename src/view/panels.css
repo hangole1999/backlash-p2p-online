@@ -1,0 +1,67 @@
+/* Added menus use the original game's blue/yellow palette with a fixed control rhythm. */
+dialog:not(.hshare-dialog){--panel-line:#4d7288;--panel-muted:#bfd0dc;width:min(440px,calc(100vw - 24px));max-width:none;max-height:calc(var(--visible-height,100dvh) - 24px);margin:auto;overflow:auto;overscroll-behavior:contain;background:#062d45;color:#f5f8fa;border:1px solid #c3b450;border-top:3px solid var(--yellow);border-radius:3px;padding:24px;font-size:14px;font-weight:500;line-height:1.5;text-shadow:none;box-shadow:0 12px 40px #0008}
+dialog:not(.hshare-dialog)::backdrop{background:#000b}
+.dialog-head{display:flex;align-items:flex-start;gap:4px;border-bottom:1px solid var(--panel-line);padding-bottom:16px;margin:0 0 22px}
+.dialog-head>div,.dialog-head>h2{flex:1;min-width:0}.dialog-head>div{display:flex;flex-direction:column;gap:6px}
+.dialog-head h2{font:900 26px/1.2 Arial,sans-serif;letter-spacing:-.02em;color:var(--yellow);margin:5px 0 0;overflow-wrap:anywhere}
+.eyebrow{order:2;font-size:12px;font-weight:500;color:var(--panel-muted);margin:0;line-height:1.4}
+.dialog-head .close,#lobby-language-button{flex:none;display:grid;place-items:center;width:44px;min-width:44px;min-height:44px;padding:0;margin:-2px 0 0;border:1px solid transparent;border-radius:2px;background:transparent;color:#e6eff5;line-height:1}
+.dialog-head .close{font-size:28px;font-weight:400}#lobby-language-button{font-size:12px;font-weight:700}
+dialog:not(.hshare-dialog) button{min-height:44px;line-height:1.35;overflow-wrap:anywhere;transition:background-color 120ms,color 120ms,border-color 120ms}
+.dialog-head button:hover,.dialog-head button:focus-visible{background:#173f58;border-color:#7291a5;color:#fff}
+label,.field-label{display:block;color:var(--panel-muted);font-size:12px;font-weight:600;line-height:1.4;margin-bottom:7px}
+select,input{width:100%;max-width:100%;min-height:48px;padding:10px 12px;border:1px solid #7892a4;border-radius:2px;background:#031f32;color:#fff;font-size:16px;line-height:1.4;font-weight:500}
+select:disabled{color:#b4c4cf;opacity:.65}input::placeholder{color:#93a9b8}
+.setup-fields{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;margin-bottom:22px}.machine-field{position:relative}.machine-field::after{content:"";position:absolute;right:2px;top:5px;width:6px;height:6px;background:var(--yellow)}
+#online[data-color="1"] .machine-field::after{background:#5dbaff}#online[data-color="2"] .machine-field::after{background:#ff6a6a}#online[data-color="3"] .machine-field::after{background:#69ec86}
+dialog:not(.hshare-dialog) .primary{display:block;width:100%;min-height:48px;padding:12px 16px;border:1px solid var(--yellow);border-radius:2px;background:var(--yellow);color:#102333;font-size:16px;font-weight:800;text-align:center;text-shadow:none}
+dialog:not(.hshare-dialog) .primary:hover:not(:disabled){background:#fff276;border-color:#fff276;color:#102333}
+dialog:not(.hshare-dialog) .primary:active:not(:disabled){background:#d4bf00;border-color:#d4bf00}
+dialog:not(.hshare-dialog) button:disabled{background:#17394f;color:#93a9b8;border-color:#496577;opacity:1;cursor:default}
+#join-form{margin-top:22px;padding-top:20px;border-top:1px solid var(--panel-line)}.join-entry{display:flex;gap:8px}.join-entry input{min-width:0;font:700 18px/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}.join-entry input::placeholder{font:400 14px Arial;letter-spacing:0;text-transform:none}
+.join-entry button{flex:0 0 auto;min-width:80px;max-width:45%;padding:10px 14px;border:1px solid #90a7b6;border-radius:2px;background:#123e58;font-size:14px;font-weight:700;color:#fff}.join-entry button:hover{background:#24536b;color:#fff}
+#status{margin:22px 0 0;padding:12px;border-left:2px solid #d6c34c;background:#021f31;color:#d6e3eb;font-size:12px;font-weight:500;line-height:1.6;min-height:44px;overflow-wrap:anywhere}
+#room-code-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 10px;margin:0 0 18px;padding:14px 12px;border:1px solid var(--panel-line);background:#031f32}#room-code-panel .field-label{grid-column:1/-1;margin:0}#room-code{font:700 clamp(18px,5vw,28px)/1.4 ui-monospace,monospace;letter-spacing:.08em;color:var(--yellow)}#copy-room{font-size:12px;padding:8px;color:#fff;border:1px solid var(--panel-line);border-radius:2px}
+.quiet-action{display:block;width:100%;min-height:44px;margin-top:10px;padding:10px 12px;border:1px solid var(--panel-line);border-radius:2px;background:transparent;font-size:13px;font-weight:600;color:#f5f8fa;text-align:center}.quiet-action:hover,#copy-room:hover{background:#173f58;color:#fff}
+.options-language{margin-bottom:24px}.option-list{display:grid;border-top:1px solid var(--panel-line)}.option-links{margin-top:22px}.option-list>button,.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:50px;width:100%;margin:0;padding:12px 8px;text-align:left;border-bottom:1px solid #3a5e75;font-size:14px;font-weight:600;color:#e9f0f5}.option-list>button:hover{background:#173f58;color:#fff}.toggle-row{cursor:pointer}.toggle-row input{accent-color:var(--yellow);width:20px;height:20px;min-height:0;flex:none;margin:0;cursor:pointer}.toggle-row:hover{background:#173f58}.exit-action{width:100%;margin-top:22px;border:1px solid #7892a4;border-radius:2px;background:#12384f;color:#fff;font-size:14px}.exit-action:hover{background:#24536b;color:#fff}
+.rules{font-size:15px;line-height:1.65;margin:0 0 22px}.controls-list{margin:0}.controls-list>div{display:grid;grid-template-columns:minmax(84px,30%) 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid var(--panel-line)}.controls-list dt{font-size:12px;font-weight:700;line-height:1.5;color:var(--yellow);overflow-wrap:anywhere}.controls-list dd{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:0}.controls-list dd span{width:100%;margin-top:3px;font-size:12px;line-height:1.5;color:var(--panel-muted)}kbd{display:inline-grid;place-items:center;min-width:27px;height:27px;border:1px solid #819baa;border-bottom-width:2px;border-radius:2px;background:#092236;font:700 12px Arial;color:#e9f0f5}
+.footnote{font-size:12px;line-height:1.65;color:var(--panel-muted);margin:20px 0 0}.credit-line{font-size:16px;line-height:1.8;margin:0}.credit-link{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:var(--yellow);font-size:13px}#option-status:empty{display:none}#help .eyebrow{display:none}
+@keyframes panel-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+dialog[open]:not(.hshare-dialog){animation:panel-enter 140ms ease-out}dialog[open]:not(.hshare-dialog)::backdrop{animation:backdrop-enter 140ms ease-out}@keyframes backdrop-enter{from{background:#0000}to{background:#000b}}
+/* Chat has its own clear title / log / composer rhythm. */
+body #chat-panel{padding:10px 12px;background:#032338ed;border:1px solid #54758b;border-left:2px solid var(--yellow);border-radius:2px;text-shadow:none}
+body #viewport>#chat-panel{height:34%;min-height:248px;max-height:320px;max-width:440px}
+body #chat-panel .chat-head{height:44px;min-height:44px;gap:4px;background:transparent;border-bottom:1px solid #3e6178;padding-bottom:6px;margin-bottom:6px}
+body #chat-panel .chat-head h2{font-size:14px;font-weight:700;letter-spacing:0}
+body #chat-panel .chat-head button{width:44px;height:44px;min-height:44px;flex:none;border-radius:2px}
+body #chat-panel .chat-head button:hover{background-color:#22485f;color:#fff}body #chat-panel .chat-head #chat-mute{background-size:18px}
+body #chat-log{margin:0 0 10px;min-height:32px}body #chat-log li{font-size:13px;line-height:1.55;grid-template-columns:58px minmax(0,1fr);gap:6px;padding:4px 0}body #chat-log .chat-author{font-size:11px;line-height:1.85}
+body #chat-input{border-radius:2px;min-height:44px;font-size:16px;line-height:1.4;padding:9px 10px;background:#001927;border-color:#7892a4}
+body .chat-submit{height:44px;min-height:44px;margin-top:4px}body #chat-send{min-height:44px;padding:8px 14px;border:1px solid #577990;border-radius:2px;background:#123e58;font-size:13px;color:var(--yellow)}body #chat-send:hover:not(:disabled){background:#24536b}body #chat-send:disabled{color:#92a9b8;opacity:.7}
+body #chat-count{font-size:11px;font-variant-numeric:tabular-nums}body #chat-feedback{font-size:12px;line-height:1.5;margin-top:4px}body #chat-panel #chat-new{min-height:44px}
+body #lobby-chat-slot #chat-panel{height:300px;margin-top:16px}
+body .corner-tools button{width:44px;height:44px;min-height:44px;transition:background-color 120ms,opacity 120ms}body .corner-tools button:active{background-color:#345166}
+body .corner-tools #pause{display:none}
+@media(max-width:600px){body #viewport>#chat-panel{position:fixed;left:12px;right:12px;top:calc(var(--visual-top,0px) + 12px);bottom:auto;width:auto;min-width:0;max-width:none;height:min(380px,calc(var(--visible-height,100dvh) - 24px));min-height:0;max-height:none;z-index:9}dialog:not(.hshare-dialog){padding:18px}.dialog-head{margin-bottom:20px;padding-bottom:14px}.dialog-head h2{font-size:24px}.setup-fields{gap:10px}.join-entry button{min-width:64px;padding:10px}#room-code{letter-spacing:.04em}#room-code-panel{padding:12px 8px}body #chat-log li{grid-template-columns:52px minmax(0,1fr)}}
+@media(max-width:1200px){
+ body[data-touch=true] #viewport>#chat-panel{padding:10px 12px;height:min(380px,calc(var(--visible-height,100dvh) - env(safe-area-inset-top,0px) - 24px));min-height:0;max-height:none}
+ body[data-touch=true] #viewport #chat-panel .chat-head{height:44px;min-height:44px}body[data-touch=true] #viewport #chat-panel .chat-head button{width:44px;height:44px;min-height:44px}
+ body[data-touch=true] #viewport #chat-panel #chat-input{min-height:44px}body[data-touch=true] #viewport #chat-panel .chat-submit{height:44px;min-height:44px}body[data-touch=true] #viewport #chat-panel #chat-send{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){dialog[open]:not(.hshare-dialog),dialog[open]:not(.hshare-dialog)::backdrop{animation:none}dialog:not(.hshare-dialog) button,body .corner-tools button{transition:none}}
+/* The root-level mobile HUD must not sit above the chat's nested stacking context. */
+body[data-chat=open] #mobile-hud{visibility:hidden}
+body #chat-panel{background:#032338}
+body[data-touch=true][data-chat=open] #viewport>#chat-panel{background:#032338}
+/* Portrait title: centre the online entry between "2 Player Game" and the copyright line instead of on it. */
+body[data-touch=true][data-layout=portrait][data-menu=title] #online-button{min-height:40px;margin-top:0;padding-block:0;line-height:40px;top:74%;transform:translate(-50%,-50%)}
+
+/* An invited friend's first action is joining: the code's button leads and creating a room steps back. */
+#online[data-invite] #host:not(:disabled){background:transparent;color:var(--yellow)}
+#online[data-invite] .join-entry button{border-color:var(--yellow);background:var(--yellow);color:#102333}
+#online[data-invite] .join-entry button:hover{background:#fff276;color:#102333}
+/* Until the arena has loaded, the online entry would open a dialog whose buttons cannot work yet. */
+body:not([data-loaded]) #online-button{visibility:hidden}
+/* Solo restart for touch after being knocked out (keyboard players press R). */
+#touch-restart{position:fixed;z-index:4;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translateX(-50%);min-height:48px;padding:0 26px;border:2px solid var(--yellow);border-radius:999px;background:#102333eb;color:var(--yellow);font-size:16px;font-weight:900;box-shadow:0 6px 24px #0008}
+#touch-restart[hidden]{display:none}

@@ -1,0 +1,34 @@
+/* Original attribution lives outside the recovered 4:3 title and never covers play. */
+#original-notice{display:none}
+body[data-screen=home][data-menu=title] #workspace{
+ --title-shell-space:24px;display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:100svh;
+ padding:12px max(12px,env(safe-area-inset-right,0px)) 12px max(12px,env(safe-area-inset-left,0px))
+}
+body[data-screen=home][data-menu=title] #app{
+ width:min(100%,calc((100svh - var(--original-notice-height,104px) - var(--title-shell-space) - 8px) * 4 / 3))
+}
+body[data-screen=home][data-menu=title] #original-notice{
+ display:flex;flex-direction:column;align-items:center;gap:2px;width:min(680px,100%);flex:none;text-align:center;color:var(--muted)
+}
+#original-notice p{margin:0;font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+#original-credits{min-height:44px;max-width:100%;padding:8px 12px;font-size:13px;font-weight:500;line-height:1.5;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;color:var(--yellow)}
+#original-credits:hover{color:#fff}
+#about .dialog-head{position:sticky;top:0;z-index:1;background:#062d45}
+#about .credit-label{margin:0 0 4px;color:var(--panel-muted);font-size:12px;font-weight:600}
+#about .credit-copy{margin:16px 0 0;font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+#about .credit-links{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:12px}
+#about .credit-link{margin-top:0;max-width:100%;align-items:center;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:1200px){
+ body[data-touch=true][data-screen=home][data-menu=title] #workspace{
+  --title-shell-space:calc(68px + env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));
+  padding-top:calc(56px + env(safe-area-inset-top,0px));padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))
+ }
+ body[data-touch=true][data-screen=home][data-menu=title][data-layout=portrait] #workspace{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+ body[data-touch=true][data-screen=home][data-menu=title][data-layout=landscape] #workspace{
+  --title-shell-space:calc(24px + env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));
+  padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))
+ }
+ body[data-touch=true][data-screen=home][data-menu=title][data-layout=landscape] #app{
+  width:min(calc(100% - 288px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)),calc((100svh - var(--original-notice-height,104px) - var(--title-shell-space) - 8px) * 4 / 3))
+ }
+}

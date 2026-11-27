@@ -1,0 +1,195 @@
+{
+  "credit": "Backlash ©2002 bamse / Masayuki Shirai. Original game materials; independent browser adaptation and P2P features by hangole. Source hashes document provenance, not a redistribution license. Rights remain with the respective holders.",
+  "files": [
+    {
+      "file": "3D_11_pod_red.png",
+      "bytes": 57909,
+      "sha256": "c1942f42fba1c6f4e736ca405b0b8fb1788d99f6d46b151b3c53999fecafee49"
+    },
+    {
+      "file": "3D_12_pod_green.png",
+      "bytes": 58713,
+      "sha256": "4c743f6e1419b928f9e3d0d3aff46a028ddc23871918514e9657cc457a997e81"
+    },
+    {
+      "file": "3D_13_pod_blue.png",
+      "bytes": 60991,
+      "sha256": "104c30c71510d19768aaa41f024c120f7fff815d28c44419107e5077b822c61e"
+    },
+    {
+      "file": "3D_14_kage.png",
+      "bytes": 2216,
+      "sha256": "b157594c869f9c221267f94d0df6474f99c4a83f50f2810a5bd62454592acff5"
+    },
+    {
+      "file": "menu_02_menu1.png",
+      "bytes": 27690,
+      "sha256": "719d03dcf3f39f99b921a1db61a9ff805f7aa2f560ac457465441ddd913a708d"
+    },
+    {
+      "file": "menu_03_menu4.png",
+      "bytes": 25410,
+      "sha256": "693dc9495ce760cc3b21d36f62ccbfcfbaba51b10d37f9357515141f99b49f01"
+    },
+    {
+      "file": "sound_01_kettei.mp3",
+      "bytes": 8359,
+      "sha256": "fe258a9061f8bf6c4e4b0be76ecb2b51bf2fa10ccf0a2f30087474775e36f94e"
+    },
+    {
+      "file": "sound_02_select.mp3",
+      "bytes": 3552,
+      "sha256": "a09196ecafb5c5b1407a475f19f3d4cb97b39494c6f51e6b5c51dbe55cd5aa93"
+    },
+    {
+      "file": "sound_03_cancel.mp3",
+      "bytes": 4388,
+      "sha256": "c2df9cc616d8a1e461b6e4448c89c9b080d51eb02b337a31b97641cee4814cbf"
+    },
+    {
+      "file": "sound_04_clash.mp3",
+      "bytes": 7523,
+      "sha256": "c8ca2df3624a4b5e09f64e52140a50e1782b84782f4dbcbf40b24799befc0659"
+    },
+    {
+      "file": "sound_05_move.mp3",
+      "bytes": 7941,
+      "sha256": "ff16377eee97ed6dc3afb4a4dccb295052a8f5e5d7d4aebc27fde1df334bff5d"
+    },
+    {
+      "file": "sound_06_7.mp3",
+      "bytes": 28630,
+      "sha256": "35f14597d495acd7f76ca4f10fd37ab612d00d28562c60af2943de300f6f5ce4"
+    },
+    {
+      "file": "sound_07_2.mp3",
+      "bytes": 28630,
+      "sha256": "f162f9ef07a7f708ca32a4f23df321ea433e49c42760e612d404946443e3f58f"
+    },
+    {
+      "file": "sound_08_8_win.mp3",
+      "bytes": 28630,
+      "sha256": "e9e946deddc84c64795f2a910ad1920e9d63884a72486bb59bb4a1687c2439a9"
+    },
+    {
+      "file": "sound_09_6_lose.mp3",
+      "bytes": 28421,
+      "sha256": "46fec7acaf1a6095f22cbc788f514d5d1f50993b1d880d64964483580d1f8d06"
+    },
+    {
+      "file": "3D_06_stage.glb",
+      "bytes": 152120,
+      "sha256": "1039c090191766aa1d930b6a86571722d4eb8d81f97564a984921c34c22dc9c2"
+    },
+    {
+      "file": "3D_06_stage__2D_tex.jpg",
+      "bytes": 25681,
+      "sha256": "233c26fac80eb3fb5e1c570f7ad242cbc80289db3732a1f66305f4cecb536a98"
+    },
+    {
+      "file": "3D_06_stage__2D_tex2.jpg",
+      "bytes": 32601,
+      "sha256": "05b04d5e5b94e6b7f9143ed82e5ec2aa84c4fca1c72be72e1d30ee3a2fbc9aec"
+    },
+    {
+      "file": "3D_06_stage__effect1_tex.jpg",
+      "bytes": 9128,
+      "sha256": "aefbc64ac8d511beae860431257c6a1e035f2084cc51b16fe07ad623c3feb830"
+    },
+    {
+      "file": "3D_06_stage__effect2_tex.jpg",
+      "bytes": 9205,
+      "sha256": "d830b9302ad3a47b63f5d480141f10f2d7d27c564874b91094572f958eb81ea0"
+    },
+    {
+      "file": "3D_07_pod.glb",
+      "bytes": 61300,
+      "sha256": "ac48348355500a4a16e87c0eed0dd1e347599e3aefce135eaa7993357e765155"
+    },
+    {
+      "file": "3D_07_pod__pod_YellowTex.jpg",
+      "bytes": 12242,
+      "sha256": "cca8da861334d378e3b69cd3b0657d0f6e41e1a8445caf889ac6578c387f66ac"
+    },
+    {
+      "file": "3D_07_pod__pod_reftex1.jpg",
+      "bytes": 2427,
+      "sha256": "27d198c123afcc7f6045ec27cc408b3520f234771ba42334d773557a87e5f030"
+    },
+    {
+      "file": "3D_07_pod__pod_reftex2.jpg",
+      "bytes": 2091,
+      "sha256": "c1dc8e9cb9c2cdaeea29ae1ed8d5bca18b88e401951db59e7a3057778ac7b46f"
+    },
+    {
+      "file": "3D_07_pod__pod_tex4.jpg",
+      "bytes": 730,
+      "sha256": "fe5e3ce0fa2c3bcdb863e2e1a2a9b4f39071f11b58a54c408028b04dd78dccfd"
+    },
+    {
+      "file": "3D_08_map.glb",
+      "bytes": 313660,
+      "sha256": "ce8151b5801962254154c4ce60c3aeeb3009180c9c53b7e4d90e69e850c8f785"
+    },
+    {
+      "file": "3D_08_map__Map_10.jpg",
+      "bytes": 2187,
+      "sha256": "51596cd30379a38501cfd90f32095491ff658a1ae34903ad3b19c7bde432e2e1"
+    },
+    {
+      "file": "3D_08_map__mapTex_1.jpg",
+      "bytes": 9291,
+      "sha256": "6f38815e3cba001bb9ca4f127823ff2be21d8156452719dc9d1aa62045212ce8"
+    },
+    {
+      "file": "3D_08_map__mapTex_1A.jpg",
+      "bytes": 7866,
+      "sha256": "aecca8cc5e89b3cb16ebda8876617d8ff4a78afd9e5b411ec8207600e20ef716"
+    },
+    {
+      "file": "3D_08_map__mapTex_2A.jpg",
+      "bytes": 2159,
+      "sha256": "2291d4ab2bbce3ded3d3fe6db9deab1766163b785dce2e57f6414444f74c77a8"
+    },
+    {
+      "file": "3D_08_map__mapTex_3A.jpg",
+      "bytes": 9071,
+      "sha256": "dbba902c5140ed2452b614b44398dafc73814ed1dd5d3533ab567c49290c0de3"
+    },
+    {
+      "file": "3D_08_map__mapTex_4.jpg",
+      "bytes": 11498,
+      "sha256": "8840380f3821fd4582b8fee4057003759160631b2bde9594208cb9803d16dfb2"
+    },
+    {
+      "file": "3D_08_map__mapTex_4A.jpg",
+      "bytes": 7222,
+      "sha256": "bbb52622f6ea42f47ccfcabab4eb339c3abeba45c8c76554f9306121e950b2de"
+    },
+    {
+      "file": "3D_08_map__mapTex_5A.jpg",
+      "bytes": 9133,
+      "sha256": "cc94219c868099c160fccecb1e039f61c0bc4499e7bb4f7380058bc9dc83b90b"
+    },
+    {
+      "file": "3D_08_map__mapTex_6A.jpg",
+      "bytes": 30524,
+      "sha256": "24ab50241f4aa7dc9f0f431f4252adf030278c4a58b7431b29f58cec9bfa6e9d"
+    },
+    {
+      "file": "menu_01_menu_model.glb",
+      "bytes": 141448,
+      "sha256": "365df3de79b244bb24fc296bbee527d4cdd5c04cc678d0794048af0e27ed49f2"
+    },
+    {
+      "file": "menu_01_menu_model__logo_tex.jpg",
+      "bytes": 84350,
+      "sha256": "4221cb603a869e3066fbefb89aba4f3c797d33c2e522fb1323fc36d7281beb44"
+    },
+    {
+      "file": "menu_01_menu_model__stageImage_tex.jpg",
+      "bytes": 19522,
+      "sha256": "c935416091ff79779e0141a7adcd706f0d67b1ed4d843b8890383f7b63509687"
+    }
+  ]
+}

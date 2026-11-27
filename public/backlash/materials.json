@@ -1,0 +1,4295 @@
+{
+  "model_pod": [
+    {
+      "faces": 273,
+      "texture": "3D_07_pod__pod_YellowTex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_YellowTex"
+        },
+        {
+          "blendConst": 0.5,
+          "blendFunc": 3,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 4,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_reftex2"
+        }
+      ]
+    },
+    {
+      "faces": 206,
+      "texture": "3D_07_pod__pod_YellowTex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_YellowTex"
+        },
+        {
+          "blendConst": 0.5,
+          "blendFunc": 3,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 4,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_reftex2"
+        }
+      ]
+    },
+    {
+      "faces": 59,
+      "texture": "3D_07_pod__pod_YellowTex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_YellowTex"
+        }
+      ]
+    },
+    {
+      "faces": 34,
+      "texture": "3D_07_pod__pod_tex4.jpg",
+      "diffuse": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "opacity": 0.5,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_tex4"
+        },
+        {
+          "blendConst": 0.5,
+          "blendFunc": 3,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 4,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "pod_reftex1"
+        }
+      ]
+    }
+  ],
+  "map1": [
+    {
+      "faces": 312,
+      "texture": "3D_08_map__mapTex_1A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_1A"
+        }
+      ]
+    },
+    {
+      "faces": 192,
+      "texture": "3D_08_map__mapTex_2A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_2A"
+        }
+      ]
+    },
+    {
+      "faces": 324,
+      "texture": "3D_08_map__mapTex_3A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_3A"
+        }
+      ]
+    },
+    {
+      "faces": 672,
+      "texture": "3D_08_map__mapTex_4A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_4A"
+        }
+      ]
+    },
+    {
+      "faces": 120,
+      "texture": "3D_08_map__mapTex_5A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_5A"
+        }
+      ]
+    },
+    {
+      "faces": 20,
+      "texture": "3D_08_map__mapTex_6A.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_6A"
+        }
+      ]
+    }
+  ],
+  "map2": [
+    {
+      "faces": 18,
+      "texture": "3D_08_map__mapTex_1.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_1"
+        }
+      ]
+    },
+    {
+      "faces": 108,
+      "texture": "3D_08_map__Map_10.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "Map #10"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_08_map__mapTex_4.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "mapTex_4"
+        }
+      ]
+    }
+  ],
+  "2D_2nd": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_4Pcolor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_4th": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_cpu2Lost_B": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_pressR": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_3rdName": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_ready": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_4thName": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_cpu3Lost_B": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "effect_moto": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__effect1_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "effect1_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__effect2_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "effect2_tex"
+        }
+      ]
+    }
+  ],
+  "2D_1Pname": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_2Plost": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_player1Lost_B": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_juni": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_3Pcolor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_1stName": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_2Pname": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_gameset": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_time01": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "stage": [
+    {
+      "faces": 72,
+      "texture": null,
+      "diffuse": [
+        0.3450980484485626,
+        0.5607843399047852,
+        0.8823530077934265,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": []
+    }
+  ],
+  "2D_time10": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "pod": [
+    {
+      "faces": 32,
+      "texture": null,
+      "diffuse": [
+        0.6901960968971252,
+        0.10196079313755035,
+        0.10196079313755035,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": []
+    }
+  ],
+  "2D_winplayer1": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_1st": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_2ndName": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_player2Lost_B": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "deadLine": [
+    {
+      "faces": 68,
+      "texture": null,
+      "diffuse": [
+        0.6000000238418579,
+        0.8941177129745483,
+        0.8392157554626465,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": []
+    }
+  ],
+  "2D_1Plost": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_winCPU2": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_1stColor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_cpu1Lost_B": [
+    {
+      "faces": 4,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_1Pcolor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_3rd": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_2Pcolor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_winCPU1": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_exit": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_4Pname": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_2ndColor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_3Pname": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_winplayer2": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_winCPU3": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    },
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_restart": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_go": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex2.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex2"
+        }
+      ]
+    }
+  ],
+  "2D_3rdColor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_4thColor": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "2D_time": [
+    {
+      "faces": 2,
+      "texture": "3D_06_stage__2D_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "2D_tex"
+        }
+      ]
+    }
+  ],
+  "warning": [
+    {
+      "faces": 4,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "image_casino": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__stageImage_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "stageImage_tex"
+        }
+      ]
+    },
+    {
+      "faces": 8,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "title": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "machineSelect": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "stageSelect": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "yellow": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "left": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "2pgame": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "image_factory": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__stageImage_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "stageImage_tex"
+        }
+      ]
+    },
+    {
+      "faces": 8,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "green": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "casino": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "1pgame": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "player2": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "blue": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "red": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "cusor": [
+    {
+      "faces": 58,
+      "texture": null,
+      "diffuse": [
+        0.8313726186752319,
+        0.8313726186752319,
+        0.8313726186752319,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "layers": []
+    }
+  ],
+  "back": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "player1": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "factory": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "copyright": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "ok": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ],
+  "right": [
+    {
+      "faces": 2,
+      "texture": "menu_01_menu_model__logo_tex.jpg",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "layers": [
+        {
+          "blendConst": 0.5,
+          "blendFunc": 2,
+          "blendSrc": 1,
+          "intensity": 1.0,
+          "repeatS": 1,
+          "repeatT": 1,
+          "texMode": 0,
+          "texTransform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "texture": "logo_tex"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><meta name="theme-color" content="#000000"><meta name="description" content="범퍼카로 상대를 경기장 밖으로 밀어내는 게임. 혼자 또는 친구와 플레이하세요."><meta name="robots" content="noindex,nofollow">
+
+
+<title>Backlash</title><link rel="icon" type="image/svg+xml" href="/icon.svg"><link rel="apple-touch-icon" href="/seo/apple-touch-icon.png">  <link rel="stylesheet" href="/jammit-brand/ui-v1.css">
+</head><body data-screen="home" data-menu="title" data-touch="false">
+<div id="mobile-hud" aria-hidden="true"><span id="mobile-player"></span><span id="mobile-clock"></span></div><button id="touch-restart" type="button" hidden data-i18n="nav.restart">재시작</button>
+<div id="workspace"><div id="app">
+  <main>
+    <div id="viewport">
+      <canvas id="arena" tabindex="0" aria-label="3D 범퍼 경기장" data-i18n-aria="aria.arena"></canvas>
+      <div id="menu-controls" role="group" aria-label="게임 메뉴" data-i18n-aria="aria.gameMenu"></div>
+      <div id="result-controls" role="group" aria-label="결과 화면 메뉴" data-i18n-aria="aria.resultMenu"></div>
+      <p id="loading" role="status" data-i18n="load.loading">LOADING</p>
+      <p id="announcement" role="status" hidden></p>
+      <button id="resume-game" data-i18n="nav.resume" hidden>재개</button>
+    <p id="menu-status" role="status"></p>
+<ol id="chat-feed" aria-hidden="true" hidden></ol>
+  <div class="control-bar">
+    <h1 aria-label="Backlash">BACKLASH</h1>
+    <nav aria-label="게임 도구" data-i18n-aria="aria.tools">
+      <div class="corner-tools"><button id="language-button" aria-label="Language" data-i18n-aria="nav.language" title="Language" data-i18n-title="nav.language">文/A</button>
+      <div id="game-tools" hidden><span id="hint" class="sr-only"></span><span id="net-quality" aria-live="off" hidden></span><button id="pause" title="" data-i18n-title="nav.pause" data-i18n="nav.pause">일시정지</button><button id="menu" title="" data-i18n-title="nav.exit" aria-label="메뉴로" data-i18n-aria="nav.exit" data-i18n="nav.menu">메뉴</button></div>
+      <section id="round-panel" aria-label="경기 결과" data-i18n-aria="aria.result" hidden><p id="result-title" class="sr-only"></p><p id="ranking" class="sr-only"></p><button id="share-result" title="" data-i18n-title="nav.shareResult" data-i18n="nav.shareResult">결과 공유</button></section>
+      <button id="chat-button" title="" data-i18n-title="chat.title" aria-keyshortcuts="Enter" aria-controls="chat-panel" aria-expanded="false" hidden data-i18n="chat.title">채팅</button><button id="help-button" title="" data-i18n-title="nav.helpTitle" data-i18n="nav.help" aria-label="조작 안내" data-i18n-aria="nav.helpTitle">조작</button>
+      <button data-i18n="nav.soundOff" id="sound" title="" data-i18n-title="nav.enableSound" aria-label="소리 켜기" data-i18n-aria="nav.enableSound" aria-pressed="false">SOUND OFF</button>
+      <button id="more-button" aria-label="더 보기" data-i18n-aria="nav.more" aria-haspopup="dialog" title="더 보기" data-i18n-title="nav.more">···</button>
+      </div><button id="online-button" data-i18n="nav.online">온라인</button>
+    </nav>
+  </div>
+  <div id="touch" role="group" aria-label="이동 방향 패드" data-i18n-aria="aria.pad"><button data-bit="1" aria-label="위로 이동" data-i18n-aria="aria.up">↑</button><button data-bit="4" aria-label="왼쪽으로 이동" data-i18n-aria="aria.left">←</button><button data-bit="2" aria-label="아래로 이동" data-i18n-aria="aria.down">↓</button><button data-bit="8" aria-label="오른쪽으로 이동" data-i18n-aria="aria.right">→</button><span class="touch-thumb" aria-hidden="true"></span></div>
+<aside id="chat-panel" aria-labelledby="chat-title" hidden>
+  <div class="chat-head"><h2 id="chat-title" data-i18n="chat.title">채팅</h2><button id="chat-mute" aria-pressed="false" data-i18n="chat.mute">알림 끄기</button><button id="chat-close" aria-label="채팅 닫기" data-i18n-aria="nav.close">×</button></div>
+  <p id="chat-connection"></p><p id="chat-empty" data-i18n="chat.empty">메시지를 보내 대화를 시작하세요.</p>
+  <ol id="chat-log" role="log" aria-label="방 채팅 기록" data-i18n-aria="chat.log" aria-live="polite" aria-relevant="additions" aria-atomic="false" tabindex="0"></ol>
+  <button id="chat-new" hidden>새 메시지</button>
+  <form id="chat-form"><label class="sr-only" for="chat-input" data-i18n="chat.message">메시지</label><textarea id="chat-input" rows="1" maxlength="512" enterkeyhint="send" placeholder="메시지 입력" data-i18n-placeholder="chat.placeholder" aria-describedby="chat-feedback chat-hint"></textarea><div class="chat-submit"><span id="chat-count">0/120</span><button id="chat-send" type="submit" data-i18n="chat.send">전송</button></div></form>
+  <p id="chat-feedback" role="status"></p><p id="chat-hint" data-i18n="chat.hint">Enter 전송 · Shift+Enter 줄바꿈 · Esc 복귀. 입력 중에도 경기는 계속됩니다.</p>
+</aside>
+    </div>
+    <section id="hud" class="sr-only" aria-label="경기 정보" data-i18n-aria="aria.hud" hidden><p id="clock"></p><p id="roster"></p></section>
+  </main>
+
+  <p id="shell-status" class="sr-only" role="status"></p><p id="chat-announcement" class="sr-only" role="status"></p>
+</div>
+<aside id="original-notice" aria-labelledby="original-summary"><p id="original-summary" data-i18n="credits.summary">Backlash(2002)를 웹으로 재구현하고 P2P 온라인 대전을 추가한 비공식 버전입니다.</p><button id="original-credits" type="button" aria-haspopup="dialog" aria-controls="about" data-i18n="nav.credits">원작·제작 정보</button></aside>
+</div>
+<dialog id="online" aria-labelledby="online-title">
+  <form method="dialog" class="dialog-head"><div><p class="eyebrow" data-i18n="room.capacity">2 PLAYERS + 2 CPU</p><h2 id="online-title" data-i18n="nav.online">ONLINE</h2></div><button type="button" id="lobby-language-button" aria-label="언어" data-i18n-aria="nav.language">文/A</button><button class="close" aria-label="온라인 닫기" data-i18n-aria="nav.close">×</button></form>
+  <div class="setup-fields">
+    <div><label for="stage" data-i18n="room.stage">경기장</label><select id="stage"><option value="foundry" data-i18n="stage.foundry">TYPE-A / FACTORY</option><option value="orbit" data-i18n="stage.orbit">TYPE-B / CASINO</option></select></div>
+    <div class="machine-field"><label for="online-color" data-i18n="room.machine">내 머신</label><select id="online-color"><option value="0" data-i18n="color.yellow">YELLOW</option><option value="1" data-i18n="color.blue">BLUE</option><option value="2" data-i18n="color.red">RED</option><option value="3" data-i18n="color.green">GREEN</option></select></div>
+  </div>
+  <div id="room-code-panel" hidden><span class="field-label" data-i18n="room.code">방 코드</span><output id="room-code" aria-label="방 코드" data-i18n-aria="room.code"></output><button id="copy-room" data-i18n="room.copy">복사</button></div>
+  <button id="host" class="primary" data-i18n="room.create">방 만들기</button><button id="ready-online" class="primary" hidden data-i18n="room.ready">준비 완료</button>
+  <form id="join-form"><label for="code" data-i18n="room.joinLabel">방 코드로 입장</label><div class="join-entry"><input id="code" maxlength="8" minlength="8" required autocomplete="off" spellcheck="false" autocapitalize="characters" aria-describedby="status" placeholder="8자리 코드" data-i18n-placeholder="room.codeHint"><button type="submit" data-i18n="room.join">입장</button></div></form>
+  <button id="copy-invite" class="quiet-action" hidden data-i18n="room.share">초대 링크 공유</button>
+  <button id="lobby-chat-button" class="quiet-action" aria-controls="chat-panel" aria-expanded="false" hidden data-i18n="chat.title">채팅</button><div id="lobby-chat-slot"></div>
+  <p id="status" role="status" data-i18n="room.instructions">방을 만들거나 코드를 입력하세요.</p>
+</dialog>
+<dialog id="help" aria-labelledby="help-title">
+  <form method="dialog" class="dialog-head"><div><p class="eyebrow" data-i18n="nav.help">CONTROLS</p><h2 id="help-title" data-i18n="nav.helpTitle">조작 안내</h2></div><button class="close" aria-label="안내 닫기" data-i18n-aria="nav.close">×</button></form>
+  <p class="rules" data-i18n="help.rules">상대를 경기장 밖으로 밀어내세요. 시간이 끝나면 생존자는 공동 1위입니다.</p>
+  <dl class="controls-list"><div><dt data-player="0">PLAYER 1</dt><dd><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd><span data-i18n="help.orWasd">또는 WASD</span></dd></div><div><dt data-player="1">PLAYER 2</dt><dd><kbd>S</kbd><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><span data-i18n="help.altD">S 대신 D도 가능</span></dd></div><div><dt data-i18n="nav.restart">재시작</dt><dd><kbd>R</kbd><span data-i18n="help.hostOnly">온라인은 방장만</span></dd></div><div><dt data-i18n="nav.pause">일시정지</dt><dd><kbd>ESC</kbd></dd></div></dl>
+  <p class="footnote" data-i18n="help.online">온라인에서는 각자 방향키 또는 WASD를 사용합니다. 친구가 준비하면 방장이 시작합니다. Enter로 채팅을 열고 Esc로 돌아옵니다. 입력 중에도 경기는 계속됩니다. 연결이 끊기면 새 방을 만들어 주세요.</p>
+</dialog>
+<dialog id="options" aria-labelledby="options-title">
+  <form method="dialog" class="dialog-head"><h2 id="options-title" data-i18n="nav.menu">메뉴</h2><button class="close" aria-label="메뉴 닫기" data-i18n-aria="nav.close">×</button></form>
+  <div class="options-language"><label for="language" data-i18n="nav.language">언어</label><select id="language" autocomplete="off"></select></div><div class="option-list"><button id="fullscreen" data-i18n="nav.fullscreen">전체 화면</button><label class="toggle-row" for="touch-toggle"><span data-i18n="nav.touch">화면 방향키</span><input id="touch-toggle" type="checkbox"></label></div><div class="option-list option-links"><button id="share-home" aria-label="게임 공유" data-i18n-aria="nav.shareGame" data-i18n="nav.shareGame">게임 공유</button><button id="help-in-options" data-i18n="nav.helpTitle">조작 안내</button><button id="about-button" data-i18n="nav.credits">크레딧</button></div><button id="leave-game" class="exit-action" hidden data-i18n="nav.exit">메뉴로</button><p id="option-status" class="footnote" role="status"></p>
+</dialog>
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog" class="dialog-head"><div><p class="eyebrow" data-i18n="nav.credits">CREDITS</p><h2 id="about-title">BACKLASH</h2></div><button class="close" aria-label="크레딧 닫기" data-i18n-aria="nav.close">×</button></form>
+  <p class="credit-label" data-i18n="credits.original">원작</p><p class="credit-line">Backlash ©2002<br>bamse / Masayuki Shirai</p>
+  <p class="credit-copy" data-i18n="nav.adaptation">웹 포팅·온라인 기능: hangole</p><p class="credit-copy" data-i18n="credits.analysis">원작 프로그램과 자료를 분석해 웹으로 재구현했으며, P2P 대전과 모바일 조작을 추가했습니다.</p>
+  <p class="credit-copy" data-i18n="credits.resources">원작의 3D 모델·이미지·음원을 사용합니다. 해당 자료의 권리는 각 권리자에게 있으며, 이 안내는 재사용 허가를 부여하지 않습니다.</p><p class="credit-copy" data-i18n="credits.independent">원작 제작진의 공식 서비스가 아닙니다.</p>
+  <div class="credit-links"><a class="credit-link" href="/backlash/CREDITS.txt" target="_blank" rel="noopener" data-i18n="nav.resourceCredits">자원 크레딧 ↗</a><a class="credit-link" href="/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener" data-i18n="credits.licenses">라이선스·권리 안내</a><a class="credit-link" href="https://jammit.hangole.com/feedback/new" target="_blank" rel="noopener noreferrer" data-i18n="credits.contact">권리 문의</a></div>
+</dialog>
+<script type="module" src="/src/main.ts"></script></body></html>

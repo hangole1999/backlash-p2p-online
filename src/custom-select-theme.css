@@ -1,0 +1,16 @@
+/* Product-specific colours and spacing. */
+:root {
+  --hselect-bg: #031f32;
+  --hselect-panel: #082d45;
+  --hselect-fg: #ffffff;
+  --hselect-muted: #b4c4cf;
+  --hselect-border: #7892a4;
+  --hselect-accent: #ffcc3e;
+  --hselect-hover: #1b465d;
+  --hselect-radius: 2px;
+  --hselect-font: inherit;
+  --hselect-height: 48px;
+}
+
+/* A closing top-layer panel must not intercept the next action during its fade. */
+.hselect-panel:not([data-open]) { pointer-events:none; }

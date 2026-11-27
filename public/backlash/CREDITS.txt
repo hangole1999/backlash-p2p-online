@@ -1,0 +1,14 @@
+Backlash — Copyright 2002 bamse (Masayuki Shirai)
+Original game: Backlash (2002), created by bamse / Masayuki Shirai.
+Independent browser reimplementation and P2P online features: hangole.
+
+This version was developed through analysis of the original program and materials.
+It uses original models, textures, menu/HUD artwork and audio.
+Rights in those materials remain with their respective rights holders.
+This notice documents attribution; it does not grant permission to reuse the materials.
+This is an independent, unofficial version, not an official service from the original creators.
+The browser engine differs from the original Director/Havok implementation.
+Original Director/Havok executables are not distributed or executed.
+
+Library licenses and rights notices: /THIRD_PARTY_NOTICES.txt
+Rights inquiries: https://jammit.hangole.com/feedback/new
